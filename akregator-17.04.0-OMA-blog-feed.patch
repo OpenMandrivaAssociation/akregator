@@ -1,21 +1,19 @@
-diff -up akregator-19.11.80/src/akregator_part.cpp.0000~ akregator-19.11.80/src/akregator_part.cpp
---- akregator-19.11.80/src/akregator_part.cpp.0000~	2019-11-22 11:13:42.728669747 +0100
-+++ akregator-19.11.80/src/akregator_part.cpp	2019-11-22 16:01:19.688631480 +0100
-@@ -131,6 +131,17 @@ static QDomDocument createDefaultFeedLis
-     apps.setAttribute(QStringLiteral("xmlUrl"), QStringLiteral("https://store.kde.org/content.rdf"));
+--- a/src/akregator_part.cpp	2026-12-10 17:06:25.336282065 +0100
++++ b/src/akregator_part.cpp	2026-12-10 17:06:25.336334726 +0100
+@@ -95,6 +95,16 @@
+     apps.setAttribute(u"xmlUrl"_s, u"https://store.kde.org/content.rdf"_s);
      mainFolder.appendChild(apps);
  
-+    // OpenMandrivaAssociation blog feeds
-+    QDomElement omaFolder = doc.createElement(QStringLiteral("outline"));
-+    omaFolder.setAttribute(QStringLiteral("text"), QStringLiteral("OpenMandriva Association"));
++    // OpenMandriva Association blog feeds
++    QDomElement omaFolder = doc.createElement(u"outline"_s);
++    omaFolder.setAttribute(u"text"_s, u"OpenMandriva Association"_s);
 +    body.appendChild(omaFolder);
 +
-+    QDomElement omaNews = doc.createElement(QStringLiteral("outline"));
-+    omaNews.setAttribute(QStringLiteral("text"), i18n("Blog and News"));
-+    omaNews.setAttribute(QStringLiteral("xmlUrl"), QStringLiteral("https://www.openmandriva.org/spip.php?page=backend&id_rubrique=10"));
++    QDomElement omaNews = doc.createElement(u"outline"_s);
++    omaNews.setAttribute(u"text"_s, i18n("Blog and News"));
++    omaNews.setAttribute(u"xmlUrl"_s, u"https://www.openmandriva.org/index.xml"_s);
 +    omaFolder.appendChild(omaNews);
 +
-+
      // spanish feed(s)
-     QDomElement spanishFolder = doc.createElement(QStringLiteral("outline"));
-     spanishFolder.setAttribute(QStringLiteral("text"), i18n("Spanish feeds"));
+     QDomElement spanishFolder = doc.createElement(u"outline"_s);
+     spanishFolder.setAttribute(u"text"_s, i18n("Spanish feeds"));

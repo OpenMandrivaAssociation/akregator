@@ -5,7 +5,7 @@
 
 Summary:	KDE feed reader application
 Name:		akregator
-Version:	26.08.3
+Version:	26.12.0
 Release:	%{?git:0.%{git}.}1
 License:	GPLv2+
 Group:		Graphical desktop/KDE
@@ -51,6 +51,7 @@ BuildRequires:	cmake(KF6UserFeedback)
 BuildRequires:	cmake(KF6TextAddonsWidgets)
 BuildRequires:	%mklibname -d KF6UserFeedbackWidgets
 BuildRequires:	boost-devel
+BuildRequires:	cmake(Qt6Keychain)
 Requires:	kdepim-runtime >= 6.0
 Suggests:	kdepim-addons >= 6.0
 
