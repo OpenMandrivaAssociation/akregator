@@ -86,6 +86,7 @@ easy news reading.
 %{_datadir}/dbus-1/interfaces/org.kde.akregator.part.xml
 %{_qtdir}/plugins/pim6/kontact/kontact_akregatorplugin.so
 %{_qtdir}/plugins/pim6/kcms/akregator
+%{_qtdir}/plugins/pim6/akregator/accountplugins/akregator_miniflux_plugin.so
 %{_qtdir}/plugins/akregatorpart.so
 
 #----------------------------------------------------------------------------
